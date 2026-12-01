@@ -6,7 +6,7 @@
         public int Value { get; } //Väärtus, set puudub, et testimise ajal väärtust muuta ei saaks.
         public OrderAttribute(int value) //Konstruktor kus omistatakse väärtus
         {
-            value = Value;
+            Value = value;
         }
     }
 }
