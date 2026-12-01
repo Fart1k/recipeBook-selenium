@@ -9,6 +9,7 @@ namespace RecipeBook_Testing
         private static string collectionName = "Selenium Collection";
         private static string updatedName = "Updated Selenium Collection";
 
+        // Abimeetod rakendusse sisselogimiseks
         internal void Login(IWebDriver driver)
         {
             driver.Url = "http://localhost:5173/login";
@@ -25,9 +26,10 @@ namespace RecipeBook_Testing
             Thread.Sleep(1500);
         }
 
+        // Test, mis kontrollib, kas kasutaja saab luua uue kollektsiooni ja kas see kuvatakse nimekirjas
         [Fact]
         [Order(1)]
-        public void CreateCollection()
+        internal void CreateCollection()
         {
             IWebDriver driver = new FirefoxDriver();
 
@@ -48,9 +50,10 @@ namespace RecipeBook_Testing
             driver.Quit();
         }
 
+        // Test, mis kontrollib, kas kasutaja saab vaadata loodud kollektsiooni detaile
         [Fact]
         [Order(2)]
-        public void ReadCollection()
+        internal void ReadCollection()
         {
             IWebDriver driver = new FirefoxDriver();
 
@@ -69,9 +72,10 @@ namespace RecipeBook_Testing
             driver.Quit();
         }
 
+        // Test, mis kontrollib, kas kasutaja saab muuta loodud kollektsiooni andmeid
         [Fact]
         [Order(3)]
-        public void UpdateCollection()
+        internal void UpdateCollection()
         {
             IWebDriver driver = new FirefoxDriver();
 
@@ -103,9 +107,10 @@ namespace RecipeBook_Testing
             driver.Quit();
         }
 
+        // Test, mis kontrollib, kas kasutaja saab kustutada loodud kollektsiooni
         [Fact]
         [Order(4)]
-        public void DeleteCollection()
+        internal void DeleteCollection()
         {
             IWebDriver driver = new FirefoxDriver();
 
