@@ -4,7 +4,7 @@ using OpenQA.Selenium.Firefox;
 namespace RecipeBook_Testing
 {
     [TestCaseOrderer("RecipeBook_Testing.PriorityOrder", "RecipeBook-Testing")]
-    public class RecipeColloectionTests
+    public class RecipeCollectionTests
     {
         private static string collectionName = "Selenium Collection";
         private static string updatedName = "Updated Selenium Collection";
